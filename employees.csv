@@ -1,0 +1,4 @@
+id,type,name,age,department,value1,value2
+1,FULLTIME,김자바,32,백엔드팀,5000.0,
+2,INTERN,박인턴,31,디자인,300.0,
+3,CONTRACT,김계약,30,법무팀,20000.0,120
